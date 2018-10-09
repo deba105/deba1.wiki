@@ -1,0 +1,2 @@
+Welcome to the deba1 wiki!
+The 2018 North Indian Ocean cyclone season is an ongoing event in the annual cycle of tropical cyclone formation. The North Indian Ocean cyclone season has no official bounds, but cyclones tend to form between April and December, with the peak from May to November. These dates conventionally delimit the period of each year when most tropical cyclones form in the northern Indian Ocean.
